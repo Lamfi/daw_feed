@@ -1,0 +1,15 @@
+{
+  "version": "1.0",
+  "last_updated": "2026-05-09",
+  "news": [
+    {
+      "id": "1",
+      "date": "MAY 09, 2026",
+      "tag": "Alpha",
+      "tagColor": "0xFFE91E63",
+      "title": "Github Rep",
+      "content": "Added new Github repo for FEED NEWS",
+      "isFeatured": false
+    }
+  ]
+}
